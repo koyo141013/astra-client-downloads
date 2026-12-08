@@ -1,6 +1,20 @@
 [
   {
     "date": "2026-12-08",
+    "version": "0.12.0",
+    "ko": [
+      "Baritone 메뉴를 켜면 선택한 광석 채굴을 즉시 시작.",
+      "주변에 광석이 없어도 전방 계단식 탐색 굴을 채굴하며 진행하고 새 위치에서 재탐색.",
+      "탐색 중 도구 자동 선택 및 중지 시 슬롯 복원. 액체·위험 블록·받침 없는 구간에서 탐색 정지."
+    ],
+    "en": [
+      "Enabling Baritone starts mining the selected ore immediately.",
+      "When no ore is found, dig a forward exploration staircase and rescan at new positions.",
+      "Select tools while exploring and restore the slot on stop; pause at fluids, hazards and unsupported terrain."
+    ]
+  },
+  {
+    "date": "2026-12-08",
     "version": "0.11.0",
     "ko": [
       "Baritone 채굴 시 단축바에서 빠른 도구 자동 선택.",
