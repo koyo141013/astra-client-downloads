@@ -1,5 +1,10 @@
 [
   {
+    "version": "0.9.0", "date": "2026-12-08",
+    "ko": ["Baritone 스타일 경로 기능 추가: /astra goto X Y Z로 좌표까지 자동 이동, /astra mine X Y Z로 지정 블록까지 이동 후 일반 채굴 동작, /astra stop으로 중지.", "로드된 지형에서 걷기 가능한 경로를 제한된 A* 탐색으로 계산하고, 점프/단차를 따라 이동. 도착·경로 없음·채굴 상태를 명령으로 확인.", "다른 모드와 명령 충돌을 피하는 로컬 Astra 명령과 메뉴의 Baritone 항목/명령 안내 연결."] ,
+    "en": ["Added Baritone-style navigation: /astra goto X Y Z walks to coordinates, /astra mine X Y Z walks to a selected block and uses normal mining actions, and /astra stop cancels navigation.", "Finds walkable routes in loaded terrain with bounded A* search and follows jumps/steps. Commands report arrival, missing paths and mining status.", "Connected local Astra commands that avoid command-name conflicts with other mods, the Baritone menu entry and its command guide."]
+  },
+  {
     "version": "0.8.0", "date": "2026-12-08",
     "ko": ["Movement 탭에 이미지에 나온 Air Jump, Anchor, Anti Void, Auto Jump, Auto Walk, Auto Wasp, Blink, Click TP, Elytra Boost/Fly, Entity Control, Fast Climb, Gui Move, High Jump, Jesus, Long Jump, No Fall, No Slow, Parkour, Reverse Step, Safe Walk, Scaffold, Slippy, Sneak, Speed, Spider, Sprint, Step, Trident Boost, Velocity 기능 항목을 추가했습니다.", "High Jump/Long Jump 점프 입력, Parkour 가장자리 감지, Safe Walk, Anti Void, Fast Climb, Spider, Elytra 이동 보조와 수중 하강 보정을 이동 틱에 연결했습니다.", "이동 중 Sprint/Sneak 상태를 처리하고, 설정 창과 한국어/영어 설명을 각 항목에 연결했습니다."],
     "en": ["Added the Movement entries shown in the reference: Air Jump, Anchor, Anti Void, Auto Jump, Auto Walk, Auto Wasp, Blink, Click TP, Elytra Boost/Fly, Entity Control, Fast Climb, Gui Move, High Jump, Jesus, Long Jump, No Fall, No Slow, Parkour, Reverse Step, Safe Walk, Scaffold, Slippy, Sneak, Speed, Spider, Sprint, Step, Trident Boost and Velocity.", "Connected High Jump/Long Jump input, Parkour edge detection, Safe Walk, Anti Void, Fast Climb, Spider, Elytra movement assistance and underwater descent adjustment to movement ticks.", "Handled Sprint/Sneak state while moving and connected the settings window plus Korean/English descriptions to each entry."]

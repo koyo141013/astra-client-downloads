@@ -1,0 +1,12 @@
+Astra Client 0.9.0 — Minecraft Java 26.2 / Fabric
+
+Baritone-style local navigation:
+- /astra goto X Y Z: walk to a coordinate.
+- /astra mine X Y Z: path to a reachable side of a block and mine it with the normal game breaking action.
+- /astra stop: stop navigation or mining.
+- /astra status: show the current navigation state.
+- Baritone is also available as a Movement menu entry; right-click it to see the command guide.
+
+Pathfinding searches loaded terrain in a bounded area using A*. It handles level paths, one-block steps and jumps, and skips unsupported, obstructed, liquid and selected hazardous blocks. It does not load distant chunks. Server movement/building rules still apply.
+
+Build: JDK 25 / Gradle 9.8.2 / Minecraft 26.2 / Fabric. Build and configured project checks passed. In-world gameplay has not been verified.
