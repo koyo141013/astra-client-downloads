@@ -1,6 +1,6 @@
 # Astra Client download site
 
-Minecraft Java 26.2 / Fabric / Astra Client 0.10.0.
+Minecraft Java 26.2 / Fabric / Astra Client 0.13.0.
 
 게시 계정: `koyo141013`, 저장소: `astra-client-downloads`.
 

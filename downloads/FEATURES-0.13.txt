@@ -1,0 +1,16 @@
+Astra Client 0.13.0 — Mining guide
+
+1. Put a pickaxe and building blocks in your hotbar.
+2. Face the direction for the exploration tunnel.
+3. Right-click Baritone in Movement to select an ore and a 4-32 block radius.
+4. Enable Baritone, or use /astra ore diamond 16.
+5. Use /astra status to read the current state and /astra stop to cancel.
+
+Exploration digs a straight tunnel two blocks high at the starting elevation. Matching ore is approached and mined separately. Missing floor is filled before advancing using cobblestone, stone, dirt, deepslate, cobbled deepslate, netherrack or oak planks. Placement needs a reachable adjacent support.
+
+Fluids, hazards, unloaded terrain, missing materials or failed placement cause exploration to wait. The server controls movement, placement and mining results.
+
+Supported ore names: coal, iron, copper, gold, redstone, lapis, diamond, emerald, quartz, ancient_debris.
+Coordinate commands remain available: /astra goto X Y Z and /astra mine X Y Z.
+
+JDK 25 build and configured project checks passed. Live-world mining and placement are not yet verified.
