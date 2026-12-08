@@ -1,57 +1,218 @@
 [
   {
-    "version": "0.10.0", "date": "2026-12-08",
-    "ko": ["Baritone에 광석 자동 탐색·채굴 추가. /astra ore [type] [radius] 또는 /astra mineores [type] [radius]로 선택한 광석을 찾아 이동하고 채굴. type 생략 시 메뉴에서 선택한 광석과 반경 사용.", "석탄, 철, 구리, 금, 레드스톤, 청금석, 다이아몬드, 에메랄드, 네더 석영, 고대 잔해 선택 지원. 메뉴 우클릭 설정에서 광석을 클릭 순환 선택하고 탐색 반경(4~32블록)을 직접 입력.", "광석 탐색은 로드된 지형의 설정 반경에서 가까운 광석을 찾고, 걸을 수 있는 경로에 있는 일반 블록을 보통 채굴 동작으로 정리해 접근. 기존 /astra mine X Y Z 좌표 지정 채굴 유지."],
-    "en": ["Added automatic ore search and mining to Baritone. Use /astra ore [type] [radius] or /astra mineores [type] [radius] to find, approach and mine selected ore. Omitting type uses the menu selection and radius.", "Supports coal, iron, copper, gold, redstone, lapis, diamond, emerald, Nether quartz and ancient debris. Right-click Baritone settings to cycle ore types and directly enter a 4-32 block search radius.", "Searches loaded terrain within the selected radius, finds the nearest ore, and clears ordinary blocks in its walkable route using normal mining actions. Existing /astra mine X Y Z coordinate mining remains available."]
+    "date": "2026-12-08",
+    "version": "0.11.0",
+    "ko": [
+      "Baritone 채굴 시 단축바에서 빠른 도구 자동 선택.",
+      "이동 정체를 감지해 경로를 다시 계산하거나 다른 광석 재탐색."
+    ],
+    "en": [
+      "Automatically select a faster hotbar tool for target and route mining.",
+      "Detect stalled movement and replan or search for another ore."
+    ]
   },
   {
-    "version": "0.9.0", "date": "2026-12-08",
-    "ko": ["Baritone 스타일 경로 기능 추가: /astra goto X Y Z로 좌표까지 자동 이동, /astra mine X Y Z로 지정 블록까지 이동 후 일반 채굴 동작, /astra stop으로 중지.", "로드된 지형에서 걷기 가능한 경로를 제한된 A* 탐색으로 계산하고, 점프/단차를 따라 이동. 도착·경로 없음·채굴 상태를 명령으로 확인.", "다른 모드와 명령 충돌을 피하는 로컬 Astra 명령과 메뉴의 Baritone 항목/명령 안내 연결."] ,
-    "en": ["Added Baritone-style navigation: /astra goto X Y Z walks to coordinates, /astra mine X Y Z walks to a selected block and uses normal mining actions, and /astra stop cancels navigation.", "Finds walkable routes in loaded terrain with bounded A* search and follows jumps/steps. Commands report arrival, missing paths and mining status.", "Connected local Astra commands that avoid command-name conflicts with other mods, the Baritone menu entry and its command guide."]
+    "version": "0.10.1",
+    "date": "2026-12-08",
+    "ko": [
+      "자동 채굴 중 마우스 버튼을 누르지 않으면 기본 입력 처리가 채굴을 취소하던 문제 수정.",
+      "범위 안에 대상 광석이 없으면 화면에 탐색 상태 표시. 기능 수에 맞춰 대기 배열 확장."
+    ],
+    "en": [
+      "Preserved automatic mining when the normal attack input is released.",
+      "Show search status when no matching ore exists in range; size cooldown storage to the module count."
+    ]
   },
   {
-    "version": "0.8.0", "date": "2026-12-08",
-    "ko": ["Movement 탭에 이미지에 나온 Air Jump, Anchor, Anti Void, Auto Jump, Auto Walk, Auto Wasp, Blink, Click TP, Elytra Boost/Fly, Entity Control, Fast Climb, Gui Move, High Jump, Jesus, Long Jump, No Fall, No Slow, Parkour, Reverse Step, Safe Walk, Scaffold, Slippy, Sneak, Speed, Spider, Sprint, Step, Trident Boost, Velocity 기능 항목을 추가했습니다.", "High Jump/Long Jump 점프 입력, Parkour 가장자리 감지, Safe Walk, Anti Void, Fast Climb, Spider, Elytra 이동 보조와 수중 하강 보정을 이동 틱에 연결했습니다.", "이동 중 Sprint/Sneak 상태를 처리하고, 설정 창과 한국어/영어 설명을 각 항목에 연결했습니다."],
-    "en": ["Added the Movement entries shown in the reference: Air Jump, Anchor, Anti Void, Auto Jump, Auto Walk, Auto Wasp, Blink, Click TP, Elytra Boost/Fly, Entity Control, Fast Climb, Gui Move, High Jump, Jesus, Long Jump, No Fall, No Slow, Parkour, Reverse Step, Safe Walk, Scaffold, Slippy, Sneak, Speed, Spider, Sprint, Step, Trident Boost and Velocity.", "Connected High Jump/Long Jump input, Parkour edge detection, Safe Walk, Anti Void, Fast Climb, Spider, Elytra movement assistance and underwater descent adjustment to movement ticks.", "Handled Sprint/Sneak state while moving and connected the settings window plus Korean/English descriptions to each entry."]
+    "version": "0.10.0",
+    "date": "2026-12-08",
+    "ko": [
+      "Baritone에 광석 자동 탐색·채굴 추가. /astra ore [type] [radius] 또는 /astra mineores [type] [radius]로 선택한 광석을 찾아 이동하고 채굴. type 생략 시 메뉴에서 선택한 광석과 반경 사용.",
+      "석탄, 철, 구리, 금, 레드스톤, 청금석, 다이아몬드, 에메랄드, 네더 석영, 고대 잔해 선택 지원. 메뉴 우클릭 설정에서 광석을 클릭 순환 선택하고 탐색 반경(4~32블록)을 직접 입력.",
+      "광석 탐색은 로드된 지형의 설정 반경에서 가까운 광석을 찾고, 걸을 수 있는 경로에 있는 일반 블록을 보통 채굴 동작으로 정리해 접근. 기존 /astra mine X Y Z 좌표 지정 채굴 유지."
+    ],
+    "en": [
+      "Added automatic ore search and mining to Baritone. Use /astra ore [type] [radius] or /astra mineores [type] [radius] to find, approach and mine selected ore. Omitting type uses the menu selection and radius.",
+      "Supports coal, iron, copper, gold, redstone, lapis, diamond, emerald, Nether quartz and ancient debris. Right-click Baritone settings to cycle ore types and directly enter a 4-32 block search radius.",
+      "Searches loaded terrain within the selected radius, finds the nearest ore, and clears ordinary blocks in its walkable route using normal mining actions. Existing /astra mine X Y Z coordinate mining remains available."
+    ]
   },
   {
-    "version": "0.7.0", "date": "2026-12-07",
-    "ko": ["Player 탭 추가. 기존 Anti AFK/Auto Eat/Auto Fish/Auto Exp를 모으고 Exp Thrower는 Auto Exp와 상태·설정 공유.", "Air Place, Anti Hunger, Auto Clicker, Auto Gap, Auto Mend, Auto Replenish, Auto Respawn, Auto Tool, Break Delay, Chest Swap 추가.", "Fake Player, Fast Use, Ghost Hand, Instant Rebreak, Liquid Interact, Middle Click Extra, Multitask, Name Protect 추가.", "No Interact, No Mining Trace, No Rotate, No Status Effects, Portals, Potion Saver, Reach, Rotation, Speed Mine 추가.", "가상 플레이어 이름/가림 별칭 직접 입력, 친구 대상 제외 연결. 시각 효과/조준 거리/채굴 진행은 클라이언트 범위이며 서버 판정을 변경하지 않음.", "자동 클릭/재채굴 사이의 대기 틱에서 공용 채굴 상태와 기본 입력이 서로 취소되지 않도록 소유권 처리."],
-    "en": ["Added the Player tab, grouped existing Anti AFK/Auto Eat/Auto Fish/Auto Exp, and linked Exp Thrower to Auto Exp.", "Added Air Place, Anti Hunger, Auto Clicker, Auto Gap, Auto Mend, Auto Replenish, Auto Respawn, Auto Tool, Break Delay and Chest Swap.", "Added Fake Player, Fast Use, Ghost Hand, Instant Rebreak, Liquid Interact, Middle Click Extra, Multitask and Name Protect.", "Added No Interact, No Mining Trace, No Rotate, No Status Effects, Portals, Potion Saver, Reach, Rotation and Speed Mine.", "Added editable dummy/alias names and friend targeting exclusions. Visual effects, targeting reach and mining progress remain client-side and do not change server rules.", "Kept ownership of automatic mining between click/rebreak delays so shared actions and vanilla input do not cancel it."]
+    "version": "0.9.0",
+    "date": "2026-12-08",
+    "ko": [
+      "Baritone 스타일 경로 기능 추가: /astra goto X Y Z로 좌표까지 자동 이동, /astra mine X Y Z로 지정 블록까지 이동 후 일반 채굴 동작, /astra stop으로 중지.",
+      "로드된 지형에서 걷기 가능한 경로를 제한된 A* 탐색으로 계산하고, 점프/단차를 따라 이동. 도착·경로 없음·채굴 상태를 명령으로 확인.",
+      "다른 모드와 명령 충돌을 피하는 로컬 Astra 명령과 메뉴의 Baritone 항목/명령 안내 연결."
+    ],
+    "en": [
+      "Added Baritone-style navigation: /astra goto X Y Z walks to coordinates, /astra mine X Y Z walks to a selected block and uses normal mining actions, and /astra stop cancels navigation.",
+      "Finds walkable routes in loaded terrain with bounded A* search and follows jumps/steps. Commands report arrival, missing paths and mining status.",
+      "Connected local Astra commands that avoid command-name conflicts with other mods, the Baritone menu entry and its command guide."
+    ]
   },
   {
-    "version": "0.6.0", "date": "2026-12-07",
-    "ko": ["검정/금색 타일형 UI와 하단 카테고리 바, 기능 설명 툴팁 추가. 기존 검색/즐겨찾기/우클릭 설정/직접 입력 유지.", "Auto Walk, Anchor Aura, Anti Anvil, Anti Bed, Arrow Dodge, Attribute Swap, Auto Anvil, Auto Armor, Auto City, Auto Log, Auto Totem 추가.", "Auto Trap, Auto Weapon, Auto Web, Bed Aura, Bow Aimbot, Bow Spam, Burrow, Criticals, Crystal Aura, Hitboxes, Hole Filler, Offhand 추가.", "Quiver, Self Anvil, Self Trap, Self Web, Surround 추가. 기존 Auto Exp와 Kill Aura 유지.", "블록 기능은 일반 설치/채굴 동작과 단축바 재료를 사용. Burrow는 점프 후 발밑 설치, Attribute Swap은 속성 기준 임시 무기 선택, Criticals는 일반 점프 하강 공격 방식."],
-    "en": ["Added a black/gold tile UI, bottom category bar and description tooltips; retained search, favorites, right-click settings and direct input.", "Added Auto Walk, Anchor Aura, Anti Anvil, Anti Bed, Arrow Dodge, Attribute Swap, Auto Anvil, Auto Armor, Auto City, Auto Log and Auto Totem.", "Added Auto Trap, Auto Weapon, Auto Web, Bed Aura, Bow Aimbot, Bow Spam, Burrow, Criticals, Crystal Aura, Hitboxes, Hole Filler and Offhand.", "Added Quiver, Self Anvil, Self Trap, Self Web and Surround; retained existing Auto Exp and Kill Aura.", "Block modules use normal placement/mining and hotbar materials. Burrow uses jump-place; Attribute Swap temporarily selects a weapon by attributes; Criticals attacks during a normal jump's descent."]
+    "version": "0.8.0",
+    "date": "2026-12-08",
+    "ko": [
+      "Movement 탭에 이미지에 나온 Air Jump, Anchor, Anti Void, Auto Jump, Auto Walk, Auto Wasp, Blink, Click TP, Elytra Boost/Fly, Entity Control, Fast Climb, Gui Move, High Jump, Jesus, Long Jump, No Fall, No Slow, Parkour, Reverse Step, Safe Walk, Scaffold, Slippy, Sneak, Speed, Spider, Sprint, Step, Trident Boost, Velocity 기능 항목을 추가했습니다.",
+      "High Jump/Long Jump 점프 입력, Parkour 가장자리 감지, Safe Walk, Anti Void, Fast Climb, Spider, Elytra 이동 보조와 수중 하강 보정을 이동 틱에 연결했습니다.",
+      "이동 중 Sprint/Sneak 상태를 처리하고, 설정 창과 한국어/영어 설명을 각 항목에 연결했습니다."
+    ],
+    "en": [
+      "Added the Movement entries shown in the reference: Air Jump, Anchor, Anti Void, Auto Jump, Auto Walk, Auto Wasp, Blink, Click TP, Elytra Boost/Fly, Entity Control, Fast Climb, Gui Move, High Jump, Jesus, Long Jump, No Fall, No Slow, Parkour, Reverse Step, Safe Walk, Scaffold, Slippy, Sneak, Speed, Spider, Sprint, Step, Trident Boost and Velocity.",
+      "Connected High Jump/Long Jump input, Parkour edge detection, Safe Walk, Anti Void, Fast Climb, Spider, Elytra movement assistance and underwater descent adjustment to movement ticks.",
+      "Handled Sprint/Sneak state while moving and connected the settings window plus Korean/English descriptions to each entry."
+    ]
   },
   {
-    "version": "0.5.0", "date": "2026-12-07",
-    "ko": ["Auto Jump 추가: 지상에서 자동 점프, 이동 중에만 동작 및 점프 간격 설정.", "Auto Eat 추가: 허기 기준 이하일 때 손/단축바 음식 섭취, 식사 완료/중지 시 원래 슬롯 복원.", "Auto Fish 추가: 서버가 동기화한 입질 상태로 회수하고 다시 던지기. 같은 찌 중복 회수 방지, 입질/재투척 대기 설정.", "Auto Exp 추가: 경험치 병 사용 간격, 단축바 자동 선택, 발밑으로 던지기 설정.", "새 기능의 우클릭 설정과 숫자 직접 입력 지원. 자동 식사/낚시/경험치 병 사용이 서로 충돌하지 않도록 처리."],
-    "en": ["Added Auto Jump with movement-only and ground-jump delay settings.", "Added Auto Eat with hunger threshold, held/hotbar food selection and original-slot restoration.", "Added Auto Fish using the synchronized bite state, duplicate-reel protection and bite/recast delays.", "Added Auto Exp with bottle-use delay, hotbar selection and downward aiming.", "Added right-click settings and direct numeric input for the new modules; coordinated automatic food, fishing and XP bottle use."]
+    "version": "0.7.0",
+    "date": "2026-12-07",
+    "ko": [
+      "Player 탭 추가. 기존 Anti AFK/Auto Eat/Auto Fish/Auto Exp를 모으고 Exp Thrower는 Auto Exp와 상태·설정 공유.",
+      "Air Place, Anti Hunger, Auto Clicker, Auto Gap, Auto Mend, Auto Replenish, Auto Respawn, Auto Tool, Break Delay, Chest Swap 추가.",
+      "Fake Player, Fast Use, Ghost Hand, Instant Rebreak, Liquid Interact, Middle Click Extra, Multitask, Name Protect 추가.",
+      "No Interact, No Mining Trace, No Rotate, No Status Effects, Portals, Potion Saver, Reach, Rotation, Speed Mine 추가.",
+      "가상 플레이어 이름/가림 별칭 직접 입력, 친구 대상 제외 연결. 시각 효과/조준 거리/채굴 진행은 클라이언트 범위이며 서버 판정을 변경하지 않음.",
+      "자동 클릭/재채굴 사이의 대기 틱에서 공용 채굴 상태와 기본 입력이 서로 취소되지 않도록 소유권 처리."
+    ],
+    "en": [
+      "Added the Player tab, grouped existing Anti AFK/Auto Eat/Auto Fish/Auto Exp, and linked Exp Thrower to Auto Exp.",
+      "Added Air Place, Anti Hunger, Auto Clicker, Auto Gap, Auto Mend, Auto Replenish, Auto Respawn, Auto Tool, Break Delay and Chest Swap.",
+      "Added Fake Player, Fast Use, Ghost Hand, Instant Rebreak, Liquid Interact, Middle Click Extra, Multitask and Name Protect.",
+      "Added No Interact, No Mining Trace, No Rotate, No Status Effects, Portals, Potion Saver, Reach, Rotation and Speed Mine.",
+      "Added editable dummy/alias names and friend targeting exclusions. Visual effects, targeting reach and mining progress remain client-side and do not change server rules.",
+      "Kept ownership of automatic mining between click/rebreak delays so shared actions and vanilla input do not cancel it."
+    ]
   },
   {
-    "version": "0.4.1", "date": "2026-12-07",
-    "ko": ["Fullbright를 실제 GPU 라이트맵 입력에 적용하고, 렌더 직후 원본 상태를 복원하도록 수정. 비활성화 시 기본 라이트맵을 다시 업로드.", "X-ray 청크 컴파일마다 설정을 고정해 전환 도중 광석/가림/액체 설정이 섞이는 문제 수정.", "X-ray 지형 갱신을 26.2의 LevelExtractor.allChanged 경로로 수정. 내부 렌더러만 초기화해 새 지형이 만들어지지 않던 문제 해결.", "X-ray 활성 시 광석 자동 최대 밝기. 광석 면의 조명값을 최대로 하고 표면 그림자를 제거. Fullbright를 따로 켤 필요 없음."],
-    "en": ["Applied Fullbright to the actual GPU lightmap input and restored the original state after rendering; disabling uploads the vanilla lightmap again.", "Kept one immutable X-ray selection per chunk compilation to prevent mixed ore, occlusion and fluid states while toggling.", "Fixed X-ray terrain rebuilding through 26.2's LevelExtractor.allChanged; directly resetting the internal renderer had failed to regenerate terrain.", "X-ray now automatically gives ore faces maximum light and removes surface shading, independently of the Fullbright toggle."]
+    "version": "0.6.0",
+    "date": "2026-12-07",
+    "ko": [
+      "검정/금색 타일형 UI와 하단 카테고리 바, 기능 설명 툴팁 추가. 기존 검색/즐겨찾기/우클릭 설정/직접 입력 유지.",
+      "Auto Walk, Anchor Aura, Anti Anvil, Anti Bed, Arrow Dodge, Attribute Swap, Auto Anvil, Auto Armor, Auto City, Auto Log, Auto Totem 추가.",
+      "Auto Trap, Auto Weapon, Auto Web, Bed Aura, Bow Aimbot, Bow Spam, Burrow, Criticals, Crystal Aura, Hitboxes, Hole Filler, Offhand 추가.",
+      "Quiver, Self Anvil, Self Trap, Self Web, Surround 추가. 기존 Auto Exp와 Kill Aura 유지.",
+      "블록 기능은 일반 설치/채굴 동작과 단축바 재료를 사용. Burrow는 점프 후 발밑 설치, Attribute Swap은 속성 기준 임시 무기 선택, Criticals는 일반 점프 하강 공격 방식."
+    ],
+    "en": [
+      "Added a black/gold tile UI, bottom category bar and description tooltips; retained search, favorites, right-click settings and direct input.",
+      "Added Auto Walk, Anchor Aura, Anti Anvil, Anti Bed, Arrow Dodge, Attribute Swap, Auto Anvil, Auto Armor, Auto City, Auto Log and Auto Totem.",
+      "Added Auto Trap, Auto Weapon, Auto Web, Bed Aura, Bow Aimbot, Bow Spam, Burrow, Criticals, Crystal Aura, Hitboxes, Hole Filler and Offhand.",
+      "Added Quiver, Self Anvil, Self Trap, Self Web and Surround; retained existing Auto Exp and Kill Aura.",
+      "Block modules use normal placement/mining and hotbar materials. Burrow uses jump-place; Attribute Swap temporarily selects a weapon by attributes; Criticals attacks during a normal jump's descent."
+    ]
   },
   {
-    "version": "0.4.0", "date": "2026-12-07",
-    "ko": ["짙은 남색/민트색 테마, 상단 카테고리 탭과 가로 기능 목록 UI로 개편.", "잠수 방지를 지속적인 캐릭터 스핀으로 변경. 회전 속도와 방향 직접 입력.", "모든 숫자 설정을 직접 입력하는 창으로 교체. Enter/적용 저장, Esc/취소로 원래 값 유지. 잘못된 값과 범위 초과 안내.", "Air Jump 추가: 공중에서 점프 키를 다시 눌러 점프. 상승 속도와 재사용 대기 설정.", "Speed 추가: 수평 이동 속도와 지상에서만 작동 옵션. Flight가 켜져 있으면 Flight 우선.", "X-ray 추가: 다이아몬드, 고대 잔해, 기타 광석 및 밝기 설정. 전환 시 지형 렌더 갱신.", "Nuker 추가: 시야와 거리가 닿는 블록을 일반 채굴 동작으로 파괴. 범위/간격/광석만 설정.", "Scaffold 추가: 단축바의 고체 블록을 발밑에 설치. 설치 간격/자동 선택 설정.", "업데이트 탭 추가. 최초 버전부터 변경 기록을 한국어/영어로 표시."],
-    "en": ["Redesigned the UI with a navy/mint theme, top category tabs and horizontal module rows.", "Changed Anti AFK to continuous spin with editable rotation speed and direction.", "Replaced numeric click-stepping with direct input. Enter/Apply saves; Esc/Cancel preserves the original value. Invalid and out-of-range input shows an error.", "Added Air Jump with jump velocity and cooldown settings. Press jump again while airborne.", "Added Speed with horizontal speed and ground-only settings. Flight takes precedence.", "Added X-ray with diamond, ancient debris, other ore and brightness settings; changing it rebuilds terrain rendering.", "Added Nuker using normal mining actions on visible reachable blocks, with range, delay and ore-only settings.", "Added Scaffold to place solid hotbar blocks below the player, with delay and auto-select settings.", "Added the Updates tab with Korean and English history from the first release."]
+    "version": "0.5.0",
+    "date": "2026-12-07",
+    "ko": [
+      "Auto Jump 추가: 지상에서 자동 점프, 이동 중에만 동작 및 점프 간격 설정.",
+      "Auto Eat 추가: 허기 기준 이하일 때 손/단축바 음식 섭취, 식사 완료/중지 시 원래 슬롯 복원.",
+      "Auto Fish 추가: 서버가 동기화한 입질 상태로 회수하고 다시 던지기. 같은 찌 중복 회수 방지, 입질/재투척 대기 설정.",
+      "Auto Exp 추가: 경험치 병 사용 간격, 단축바 자동 선택, 발밑으로 던지기 설정.",
+      "새 기능의 우클릭 설정과 숫자 직접 입력 지원. 자동 식사/낚시/경험치 병 사용이 서로 충돌하지 않도록 처리."
+    ],
+    "en": [
+      "Added Auto Jump with movement-only and ground-jump delay settings.",
+      "Added Auto Eat with hunger threshold, held/hotbar food selection and original-slot restoration.",
+      "Added Auto Fish using the synchronized bite state, duplicate-reel protection and bite/recast delays.",
+      "Added Auto Exp with bottle-use delay, hotbar selection and downward aiming.",
+      "Added right-click settings and direct numeric input for the new modules; coordinated automatic food, fishing and XP bottle use."
+    ]
   },
   {
-    "version": "0.3.0", "date": "2026-12-07",
-    "ko": ["Astra Client로 이름 변경. GUI, 모드 이름, 배포 파일명 반영.", "Nametags 추가: 대상별 이름, 체력, 거리 표시 설정.", "Fullbright 추가: 밝기 및 어둠 효과 억제. 끄면 원래 라이트맵 복원.", "Better Tooltips 추가: 상세 내구도, ID, 스택 수, 보관함/꾸러미 내용 텍스트 미리보기.", "기존 Aster 설정을 읽고 astra.json으로 저장하도록 마이그레이션."],
-    "en": ["Renamed the client to Astra Client in the GUI, metadata and downloads.", "Added Nametags with target, health and distance settings.", "Added Fullbright with brightness and darkness suppression; disabling restores vanilla lighting.", "Added Better Tooltips: durability, IDs, stack counts and container/bundle text previews.", "Migrated existing Aster settings to astra.json."]
+    "version": "0.4.1",
+    "date": "2026-12-07",
+    "ko": [
+      "Fullbright를 실제 GPU 라이트맵 입력에 적용하고, 렌더 직후 원본 상태를 복원하도록 수정. 비활성화 시 기본 라이트맵을 다시 업로드.",
+      "X-ray 청크 컴파일마다 설정을 고정해 전환 도중 광석/가림/액체 설정이 섞이는 문제 수정.",
+      "X-ray 지형 갱신을 26.2의 LevelExtractor.allChanged 경로로 수정. 내부 렌더러만 초기화해 새 지형이 만들어지지 않던 문제 해결.",
+      "X-ray 활성 시 광석 자동 최대 밝기. 광석 면의 조명값을 최대로 하고 표면 그림자를 제거. Fullbright를 따로 켤 필요 없음."
+    ],
+    "en": [
+      "Applied Fullbright to the actual GPU lightmap input and restored the original state after rendering; disabling uploads the vanilla lightmap again.",
+      "Kept one immutable X-ray selection per chunk compilation to prevent mixed ore, occlusion and fluid states while toggling.",
+      "Fixed X-ray terrain rebuilding through 26.2's LevelExtractor.allChanged; directly resetting the internal renderer had failed to regenerate terrain.",
+      "X-ray now automatically gives ore faces maximum light and removes surface shading, independently of the Fullbright toggle."
+    ]
   },
   {
-    "version": "0.2.0", "date": "2026-12-07",
-    "ko": ["세로 패널 UI를 사이드바와 기능 카드 대시보드로 개편.", "모든 기능 카드에서 우클릭 설정 지원. 즐겨찾기 아이콘 위 우클릭도 설정 창을 열도록 수정.", "한국어/영어 즉시 전환 추가. 킬아우라와 ESP의 대상 설정 분리.", "No Fall 및 초기 점프/팔 흔들기 방식 Anti AFK 추가.", "No Fall 이동 패킷 초기화 오류로 연결이 끊기던 문제 수정."],
-    "en": ["Replaced column panels with a sidebar and module-card dashboard.", "Added right-click settings on every card, including the favorite icon area.", "Added Korean/English switching and separate targeting for Kill Aura and ESP.", "Added No Fall and the original jump/swing Anti AFK.", "Fixed the No Fall packet-initialization error that disconnected worlds."]
+    "version": "0.4.0",
+    "date": "2026-12-07",
+    "ko": [
+      "짙은 남색/민트색 테마, 상단 카테고리 탭과 가로 기능 목록 UI로 개편.",
+      "잠수 방지를 지속적인 캐릭터 스핀으로 변경. 회전 속도와 방향 직접 입력.",
+      "모든 숫자 설정을 직접 입력하는 창으로 교체. Enter/적용 저장, Esc/취소로 원래 값 유지. 잘못된 값과 범위 초과 안내.",
+      "Air Jump 추가: 공중에서 점프 키를 다시 눌러 점프. 상승 속도와 재사용 대기 설정.",
+      "Speed 추가: 수평 이동 속도와 지상에서만 작동 옵션. Flight가 켜져 있으면 Flight 우선.",
+      "X-ray 추가: 다이아몬드, 고대 잔해, 기타 광석 및 밝기 설정. 전환 시 지형 렌더 갱신.",
+      "Nuker 추가: 시야와 거리가 닿는 블록을 일반 채굴 동작으로 파괴. 범위/간격/광석만 설정.",
+      "Scaffold 추가: 단축바의 고체 블록을 발밑에 설치. 설치 간격/자동 선택 설정.",
+      "업데이트 탭 추가. 최초 버전부터 변경 기록을 한국어/영어로 표시."
+    ],
+    "en": [
+      "Redesigned the UI with a navy/mint theme, top category tabs and horizontal module rows.",
+      "Changed Anti AFK to continuous spin with editable rotation speed and direction.",
+      "Replaced numeric click-stepping with direct input. Enter/Apply saves; Esc/Cancel preserves the original value. Invalid and out-of-range input shows an error.",
+      "Added Air Jump with jump velocity and cooldown settings. Press jump again while airborne.",
+      "Added Speed with horizontal speed and ground-only settings. Flight takes precedence.",
+      "Added X-ray with diamond, ancient debris, other ore and brightness settings; changing it rebuilds terrain rendering.",
+      "Added Nuker using normal mining actions on visible reachable blocks, with range, delay and ore-only settings.",
+      "Added Scaffold to place solid hotbar blocks below the player, with delay and auto-select settings.",
+      "Added the Updates tab with Korean and English history from the first release."
+    ]
   },
   {
-    "version": "0.1.0", "date": "2026-12-07",
-    "ko": ["Minecraft Java 26.2 / Fabric 기반 Aster Client 최초 구현.", "보라색 클릭 GUI, 카테고리 패널, 검색, 즐겨찾기, 설정 저장 추가.", "Flight, Kill Aura, ESP와 개별 설정 구현.", "오른쪽 Shift로 메뉴 열기/닫기, 실행 및 월드 종료 시 기능 꺼짐 처리."],
-    "en": ["Initial Aster Client for Minecraft Java 26.2 / Fabric.", "Added purple click GUI, category panels, search, favorites and saved settings.", "Implemented Flight, Kill Aura and ESP with settings.", "Added Right Shift menu control and disabled modules on startup/world exit."]
+    "version": "0.3.0",
+    "date": "2026-12-07",
+    "ko": [
+      "Astra Client로 이름 변경. GUI, 모드 이름, 배포 파일명 반영.",
+      "Nametags 추가: 대상별 이름, 체력, 거리 표시 설정.",
+      "Fullbright 추가: 밝기 및 어둠 효과 억제. 끄면 원래 라이트맵 복원.",
+      "Better Tooltips 추가: 상세 내구도, ID, 스택 수, 보관함/꾸러미 내용 텍스트 미리보기.",
+      "기존 Aster 설정을 읽고 astra.json으로 저장하도록 마이그레이션."
+    ],
+    "en": [
+      "Renamed the client to Astra Client in the GUI, metadata and downloads.",
+      "Added Nametags with target, health and distance settings.",
+      "Added Fullbright with brightness and darkness suppression; disabling restores vanilla lighting.",
+      "Added Better Tooltips: durability, IDs, stack counts and container/bundle text previews.",
+      "Migrated existing Aster settings to astra.json."
+    ]
+  },
+  {
+    "version": "0.2.0",
+    "date": "2026-12-07",
+    "ko": [
+      "세로 패널 UI를 사이드바와 기능 카드 대시보드로 개편.",
+      "모든 기능 카드에서 우클릭 설정 지원. 즐겨찾기 아이콘 위 우클릭도 설정 창을 열도록 수정.",
+      "한국어/영어 즉시 전환 추가. 킬아우라와 ESP의 대상 설정 분리.",
+      "No Fall 및 초기 점프/팔 흔들기 방식 Anti AFK 추가.",
+      "No Fall 이동 패킷 초기화 오류로 연결이 끊기던 문제 수정."
+    ],
+    "en": [
+      "Replaced column panels with a sidebar and module-card dashboard.",
+      "Added right-click settings on every card, including the favorite icon area.",
+      "Added Korean/English switching and separate targeting for Kill Aura and ESP.",
+      "Added No Fall and the original jump/swing Anti AFK.",
+      "Fixed the No Fall packet-initialization error that disconnected worlds."
+    ]
+  },
+  {
+    "version": "0.1.0",
+    "date": "2026-12-07",
+    "ko": [
+      "Minecraft Java 26.2 / Fabric 기반 Aster Client 최초 구현.",
+      "보라색 클릭 GUI, 카테고리 패널, 검색, 즐겨찾기, 설정 저장 추가.",
+      "Flight, Kill Aura, ESP와 개별 설정 구현.",
+      "오른쪽 Shift로 메뉴 열기/닫기, 실행 및 월드 종료 시 기능 꺼짐 처리."
+    ],
+    "en": [
+      "Initial Aster Client for Minecraft Java 26.2 / Fabric.",
+      "Added purple click GUI, category panels, search, favorites and saved settings.",
+      "Implemented Flight, Kill Aura and ESP with settings.",
+      "Added Right Shift menu control and disabled modules on startup/world exit."
+    ]
   }
 ]
