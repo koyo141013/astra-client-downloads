@@ -1,5 +1,17 @@
 [
   {
+    "version": "0.13.0",
+    "en": [
+      "Explore in a straight two-block-high tunnel at the starting elevation.",
+      "Place ordinary hotbar building blocks across missing floor sections and wait for a confirmed floor before advancing; wait if materials or support are unavailable."
+    ],
+    "ko": [
+      "탐색 굴을 시작 높이를 유지하는 높이 2블록의 일자 굴로 변경.",
+      "앞쪽 바닥이 비었으면 단축바의 일반 고체 블록을 설치하고 바닥이 확인된 뒤 이동. 설치 재료가 없거나 설치가 막히면 대기."
+    ],
+    "date": "2026-12-08"
+  },
+  {
     "date": "2026-12-08",
     "version": "0.12.0",
     "ko": [
