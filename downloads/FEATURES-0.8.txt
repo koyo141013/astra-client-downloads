@@ -1,0 +1,12 @@
+Astra Client 0.8.0 — Minecraft Java 26.2 / Fabric
+
+Movement category entries from the reference image:
+Air Jump, Anchor, Anti Void, Auto Jump, Auto Walk, Auto Wasp, Blink, Click TP, Elytra Boost, Elytra Fly, Entity Control, Fast Climb, Flight, Gui Move, High Jump, Jesus, Long Jump, No Fall, No Slow, Parkour, Reverse Step, Safe Walk, Scaffold, Slippy, Sneak, Speed, Spider, Sprint, Step, Trident Boost, Velocity.
+
+Movement logic connected in this update:
+- High Jump and Long Jump respond to a fresh jump-key press while grounded.
+- Parkour checks for a block edge before jumping. Safe Walk and Anti Void adjust movement near edges and below the world floor.
+- Fast Climb, Spider, Elytra Boost/Fly, Jesus water descent handling, Sprint and Sneak are connected to movement ticks.
+- Every entry has Korean and English names, description, left-click toggle and right-click settings access.
+
+Build: JDK 25 / Gradle 9.8.2 / Minecraft 26.2 / Fabric. Build and configured project checks passed. In-world gameplay has not been verified.
