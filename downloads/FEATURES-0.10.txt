@@ -1,0 +1,11 @@
+Astra Client 0.10.0 — Minecraft Java 26.2 / Fabric
+
+Baritone ore search and mining:
+- In the Baritone module settings, left-click the Ore row to cycle the selected ore. Click the Search radius value to type 4-32 blocks.
+- `/astra ore` starts searching with the menu selection and radius.
+- `/astra ore diamond 16` or `/astra mineores ancient_debris 24` selects an ore and radius for this run.
+- `/astra stop` cancels; `/astra status` shows the current state.
+- Supported types: coal, iron, copper, gold, redstone, lapis, diamond, emerald, quartz and ancient_debris. Deepslate variants are included for overworld ores.
+- The nearest matching ore is searched in loaded terrain within the radius. Route planning uses bounded A*; breakable route blocks are cleared with ordinary mining actions. The existing `/astra mine X Y Z` coordinate-target mode remains available.
+
+Build: JDK 25 / Gradle 9.8.2 / Minecraft 26.2 / Fabric. Build and configured project checks passed. In-world ore finding and mining have not been verified.

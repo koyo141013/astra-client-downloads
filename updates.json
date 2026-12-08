@@ -1,5 +1,10 @@
 [
   {
+    "version": "0.10.0", "date": "2026-12-08",
+    "ko": ["Baritone에 광석 자동 탐색·채굴 추가. /astra ore [type] [radius] 또는 /astra mineores [type] [radius]로 선택한 광석을 찾아 이동하고 채굴. type 생략 시 메뉴에서 선택한 광석과 반경 사용.", "석탄, 철, 구리, 금, 레드스톤, 청금석, 다이아몬드, 에메랄드, 네더 석영, 고대 잔해 선택 지원. 메뉴 우클릭 설정에서 광석을 클릭 순환 선택하고 탐색 반경(4~32블록)을 직접 입력.", "광석 탐색은 로드된 지형의 설정 반경에서 가까운 광석을 찾고, 걸을 수 있는 경로에 있는 일반 블록을 보통 채굴 동작으로 정리해 접근. 기존 /astra mine X Y Z 좌표 지정 채굴 유지."],
+    "en": ["Added automatic ore search and mining to Baritone. Use /astra ore [type] [radius] or /astra mineores [type] [radius] to find, approach and mine selected ore. Omitting type uses the menu selection and radius.", "Supports coal, iron, copper, gold, redstone, lapis, diamond, emerald, Nether quartz and ancient debris. Right-click Baritone settings to cycle ore types and directly enter a 4-32 block search radius.", "Searches loaded terrain within the selected radius, finds the nearest ore, and clears ordinary blocks in its walkable route using normal mining actions. Existing /astra mine X Y Z coordinate mining remains available."]
+  },
+  {
     "version": "0.9.0", "date": "2026-12-08",
     "ko": ["Baritone 스타일 경로 기능 추가: /astra goto X Y Z로 좌표까지 자동 이동, /astra mine X Y Z로 지정 블록까지 이동 후 일반 채굴 동작, /astra stop으로 중지.", "로드된 지형에서 걷기 가능한 경로를 제한된 A* 탐색으로 계산하고, 점프/단차를 따라 이동. 도착·경로 없음·채굴 상태를 명령으로 확인.", "다른 모드와 명령 충돌을 피하는 로컬 Astra 명령과 메뉴의 Baritone 항목/명령 안내 연결."] ,
     "en": ["Added Baritone-style navigation: /astra goto X Y Z walks to coordinates, /astra mine X Y Z walks to a selected block and uses normal mining actions, and /astra stop cancels navigation.", "Finds walkable routes in loaded terrain with bounded A* search and follows jumps/steps. Commands report arrival, missing paths and mining status.", "Connected local Astra commands that avoid command-name conflicts with other mods, the Baritone menu entry and its command guide."]
