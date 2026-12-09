@@ -1,5 +1,19 @@
 [
   {
+    "en": [
+      "Added dedicated builds for Minecraft Java 26.1 and 26.3, alongside 26.2.",
+      "Ported screen and terrain refresh APIs for 26.1, and SDL input, swing animation and bundle tooltip APIs for 26.3.",
+      "Added per-Minecraft-version downloads, Fabric API requirements and checksums to the website."
+    ],
+    "date": "2026-12-09",
+    "version": "0.14.0",
+    "ko": [
+      "Minecraft Java 26.1 및 26.3용 전용 빌드 추가. 기존 26.2 지원 유지.",
+      "26.1 화면·지형 갱신 API 및 26.3 SDL 입력·팔 애니메이션·꾸러미 툴팁 API에 맞춰 포팅.",
+      "사이트에 Minecraft 버전별 다운로드·Fabric API 요구 버전·체크섬 제공."
+    ]
+  },
+  {
     "version": "0.13.0",
     "en": [
       "Explore in a straight two-block-high tunnel at the starting elevation.",
