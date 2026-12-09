@@ -1,5 +1,17 @@
 [
   {
+    "version": "0.15.0",
+    "date": "2026-12-09",
+    "en": [
+      "Added a dedicated Minecraft Java 26.4 build and website download, alongside 26.1, 26.2 and 26.3.",
+      "Ported screen rendering, widget visibility, mouse input and serializable command argument APIs for 26.4."
+    ],
+    "ko": [
+      "Minecraft Java 26.4 전용 빌드와 사이트 다운로드 추가. 26.1·26.2·26.3 빌드 유지.",
+      "26.4 화면 렌더링·위젯 표시·마우스 입력·직렬화 명령 인자 API에 맞춰 포팅."
+    ]
+  },
+  {
     "en": [
       "Added dedicated builds for Minecraft Java 26.1 and 26.3, alongside 26.2.",
       "Ported screen and terrain refresh APIs for 26.1, and SDL input, swing animation and bundle tooltip APIs for 26.3.",

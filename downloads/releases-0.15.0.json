@@ -1,0 +1,34 @@
+[
+  {
+    "minecraft": "26.1",
+    "fabricApi": "0.145.1+26.1",
+    "sha256": "7f72d43ee95ae521d7fada24acfbb2290c6a9e5f82398968d4f6070b1d2c565d",
+    "file": "astra-client-26.1-0.15.0.jar",
+    "bytes": 167259,
+    "version": "0.15.0"
+  },
+  {
+    "minecraft": "26.2",
+    "fabricApi": "0.161.1+26.2",
+    "sha256": "3769f1d5dfb4af2a589bfd14a346d27f92b0399e81afa109543295ca91bbdc5d",
+    "file": "astra-client-26.2-0.15.0.jar",
+    "bytes": 167464,
+    "version": "0.15.0"
+  },
+  {
+    "minecraft": "26.3",
+    "fabricApi": "0.169.0+26.3",
+    "sha256": "c13dd2f75dac7dd210be682fa1dbd4a55cdb6a2efb8a5ec3d78170cadcf0eb8b",
+    "file": "astra-client-26.3-0.15.0.jar",
+    "bytes": 167640,
+    "version": "0.15.0"
+  },
+  {
+    "minecraft": "26.4",
+    "fabricApi": "0.169.2+26.4",
+    "sha256": "d0979aee69139977a0b562ea907b500e5da4a09e726519192bf17e0b2012eea7",
+    "file": "astra-client-26.4-0.15.0.jar",
+    "bytes": 167608,
+    "version": "0.15.0"
+  }
+]
